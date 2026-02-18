@@ -5,4 +5,9 @@ main {
     @media (min-width: 768px) {
         padding: var(--space-2xl) var(--space-lg);
     }
+
+    #filters{
+        display: flex;
+        justify-content: space-between;
+    }
 }
